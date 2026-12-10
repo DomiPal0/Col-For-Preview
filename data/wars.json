@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-08 23:36 UTC",
+  "updated_at": "2026-12-10 03:12 UTC",
   "refresh_pages": 1,
   "wars": [
+    {
+      "page": 1,
+      "title": "COLOMBIA FORCE vs Indo Freedom",
+      "date": "2026/12/10",
+      "left": {
+        "name": "COLOMBIA FORCE",
+        "rank": "# 102",
+        "glory": "21,472",
+        "division": "Triumphant #102"
+      },
+      "right": {
+        "name": "Indo Freedom",
+        "rank": "# 119",
+        "glory": "21,476",
+        "division": "Triumphant #119"
+      },
+      "result": "-182",
+      "stars": [
+        "—",
+        "—"
+      ],
+      "size": "—",
+      "notes": "Close War"
+    },
     {
       "page": 1,
       "title": "COLOMBIA FORCE vs Cамородки NEW",
